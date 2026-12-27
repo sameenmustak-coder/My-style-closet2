@@ -1,0 +1,6 @@
+{
+  "name": "My Style Closet",
+  "description": "A multi-vendor women's clothing marketplace connecting customers with local shops, boutiques, and independent tailors. Your Style, Your Choice, Your Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

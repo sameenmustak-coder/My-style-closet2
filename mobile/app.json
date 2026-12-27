@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "My Style Closet",
+    "slug": "my-style-closet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "mystylecloset",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#fbf7f1",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "in.mystylecloset.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#722f37"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0",
+            "minSdkVersion": 24
+          }
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "extra": {
+      "apiBaseUrl": "https://api.mystylecloset.in/api/v1",
+      "targetAndroidApiLevel": 36,
+      "minAndroidVersion": "7.0"
+    }
+  }
+}

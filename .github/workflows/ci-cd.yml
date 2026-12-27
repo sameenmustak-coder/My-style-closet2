@@ -1,0 +1,110 @@
+name: My Style Closet CI/CD Pipeline
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+    branches: [main, staging]
+  schedule:
+    # Daily backup and restore verification at 02:00 UTC (TECH §8)
+    - cron: '0 2 * * *'
+
+jobs:
+  lint_and_unit:
+    name: Lint and Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npx vitest run src/shared/tests/infrastructure.test.ts src/modules/pricing/tests/pricing.test.ts src/modules/offers/tests/offers.test.ts src/modules/orders/tests/orders.test.ts
+
+  api_tests:
+    name: API & Contract Tests
+    needs: lint_and_unit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx vitest run src/shared/tests/repository.contract.test.ts src/shared/tests/postgresIntegration.test.ts
+
+  full_regression:
+    name: Full Regression Suite (ISO/IEC/IEEE 29119)
+    needs: api_tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run test:all
+
+  security_and_accessibility:
+    name: Security & Accessibility Checks
+    needs: full_regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx vitest run src/shared/tests/security.test.ts src/shared/tests/accessibility.test.tsx src/shared/tests/performance.test.ts
+      - run: npm run build
+
+  deploy_staging:
+    name: Deploy to Staging
+    needs: [lint_and_unit, api_tests, full_regression, security_and_accessibility]
+    if: github.ref == 'refs/heads/staging' || github.ref == 'refs/heads/main'
+    environment:
+      name: staging
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Verify database migrations and staging readiness
+        env:
+          APP_ENV: staging
+          STORAGE_MODE: postgresql
+        run: npx tsx scripts/release-gate.ts --env staging --verify-only
+
+  deploy_production:
+    name: Deploy to Production (Manual Acceptance Gate)
+    needs: deploy_staging
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: production
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Verify backup restore & production release gate
+        env:
+          APP_ENV: production
+          STORAGE_MODE: postgresql
+        run: npx tsx scripts/db-backup.ts --verify-restore

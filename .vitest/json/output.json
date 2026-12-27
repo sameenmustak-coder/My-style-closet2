@@ -1,0 +1,1566 @@
+{
+  "numTotalTestSuites": 52,
+  "numPassedTestSuites": 52,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 115,
+  "numPassedTests": 115,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 14,
+    "total": 14,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1798023089169,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Config loader"],
+          "fullName": "Stage 3 — Core infrastructure Config loader UNIT-INFRA-01: loadConfig applies safe defaults",
+          "status": "passed",
+          "title": "UNIT-INFRA-01: loadConfig applies safe defaults",
+          "duration": 4.295630999999958,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Config loader"],
+          "fullName": "Stage 3 — Core infrastructure Config loader UNIT-INFRA-02: loadConfig parses valid overrides and uses error level in test env",
+          "status": "passed",
+          "title": "UNIT-INFRA-02: loadConfig parses valid overrides and uses error level in test env",
+          "duration": 1.00635299999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Config loader"],
+          "fullName": "Stage 3 — Core infrastructure Config loader UNIT-INFRA-03: loadConfig rejects invalid NODE_ENV, LOG_LEVEL, STORAGE_MODE, and PORT",
+          "status": "passed",
+          "title": "UNIT-INFRA-03: loadConfig rejects invalid NODE_ENV, LOG_LEVEL, STORAGE_MODE, and PORT",
+          "duration": 5.330323000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Logger & redaction"],
+          "fullName": "Stage 3 — Core infrastructure Logger & redaction UNIT-INFRA-04: redactMeta masks sensitive nested fields",
+          "status": "passed",
+          "title": "UNIT-INFRA-04: redactMeta masks sensitive nested fields",
+          "duration": 1.0305569999999307,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Logger & redaction"],
+          "fullName": "Stage 3 — Core infrastructure Logger & redaction UNIT-INFRA-05: createLogger respects threshold and formats UTC JSON lines",
+          "status": "passed",
+          "title": "UNIT-INFRA-05: createLogger respects threshold and formats UTC JSON lines",
+          "duration": 2.3851960000000645,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 3 — Core infrastructure",
+            "Error classes & unified JSON format"
+          ],
+          "fullName": "Stage 3 — Core infrastructure Error classes & unified JSON format UNIT-INFRA-06: standard error classes carry expected HTTP codes",
+          "status": "passed",
+          "title": "UNIT-INFRA-06: standard error classes carry expected HTTP codes",
+          "duration": 0.7182500000000118,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 3 — Core infrastructure",
+            "Error classes & unified JSON format"
+          ],
+          "fullName": "Stage 3 — Core infrastructure Error classes & unified JSON format API-INFRA-01: sendSuccess returns unified envelope with optional meta",
+          "status": "passed",
+          "title": "API-INFRA-01: sendSuccess returns unified envelope with optional meta",
+          "duration": 35.541563,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 3 — Core infrastructure",
+            "Error classes & unified JSON format"
+          ],
+          "fullName": "Stage 3 — Core infrastructure Error classes & unified JSON format API-INFRA-02: malformed JSON body returns consistent 400 VALIDATION_ERROR",
+          "status": "passed",
+          "title": "API-INFRA-02: malformed JSON body returns consistent 400 VALIDATION_ERROR",
+          "duration": 28.640946999999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Request validation helper"],
+          "fullName": "Stage 3 — Core infrastructure Request validation helper UNIT-INFRA-07: validateObject returns trimmed valid object",
+          "status": "passed",
+          "title": "UNIT-INFRA-07: validateObject returns trimmed valid object",
+          "duration": 1.2923240000000078,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Request validation helper"],
+          "fullName": "Stage 3 — Core infrastructure Request validation helper UNIT-INFRA-08: validateObject rejects unexpected fields, bad types, and out-of-range values",
+          "status": "passed",
+          "title": "UNIT-INFRA-08: validateObject rejects unexpected fields, bad types, and out-of-range values",
+          "duration": 1.1902569999999741,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Request validation helper"],
+          "fullName": "Stage 3 — Core infrastructure Request validation helper UNIT-INFRA-09: validateObject checks missing required fields, max limits, and string/number types",
+          "status": "passed",
+          "title": "UNIT-INFRA-09: validateObject checks missing required fields, max limits, and string/number types",
+          "duration": 0.9788719999999103,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Request validation helper"],
+          "fullName": "Stage 3 — Core infrastructure Request validation helper API-INFRA-03: validateBody middleware returns consistent 400 error on invalid input",
+          "status": "passed",
+          "title": "API-INFRA-03: validateBody middleware returns consistent 400 error on invalid input",
+          "duration": 8.909886999999912,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Rate limiter"],
+          "fullName": "Stage 3 — Core infrastructure Rate limiter API-INFRA-04: returns 429 RATE_LIMITED with Retry-After and resets after window",
+          "status": "passed",
+          "title": "API-INFRA-04: returns 429 RATE_LIMITED with Retry-After and resets after window",
+          "duration": 18.685684000000037,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Security headers"],
+          "fullName": "Stage 3 — Core infrastructure Security headers API-INFRA-05: sets security headers and hides X-Powered-By",
+          "status": "passed",
+          "title": "API-INFRA-05: sets security headers and hides X-Powered-By",
+          "duration": 6.968140999999946,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 3 — Core infrastructure", "Security headers"],
+          "fullName": "Stage 3 — Core infrastructure Security headers API-INFRA-06: sets HSTS header in production mode",
+          "status": "passed",
+          "title": "API-INFRA-06: sets HSTS header in production mode",
+          "duration": 3.5963199999999915,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023108834,
+      "endTime": 1798023108955.5964,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/shared/tests/infrastructure.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Repository contract suite [in-memory]"],
+          "fullName": "Repository contract suite [in-memory] REPO-CONTRACT-01: exposes all 37 entities from 04_Database_Design.md",
+          "status": "passed",
+          "title": "REPO-CONTRACT-01: exposes all 37 entities from 04_Database_Design.md",
+          "duration": 3.9480669999999805,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository contract suite [in-memory]"],
+          "fullName": "Repository contract suite [in-memory] REPO-CONTRACT-02: users supports CRUD, UTC timestamps, immutability, findByPhone, and unique phone",
+          "status": "passed",
+          "title": "REPO-CONTRACT-02: users supports CRUD, UTC timestamps, immutability, findByPhone, and unique phone",
+          "duration": 7.461882000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository contract suite [in-memory]"],
+          "fullName": "Repository contract suite [in-memory] REPO-CONTRACT-03: enforces unique keys and lookup methods for categories, payments, coupons, and settings",
+          "status": "passed",
+          "title": "REPO-CONTRACT-03: enforces unique keys and lookup methods for categories, payments, coupons, and settings",
+          "duration": 2.984897999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository contract suite [in-memory]"],
+          "fullName": "Repository contract suite [in-memory] REPO-CONTRACT-04: product_variants supports findBySku, findByProductId, and atomic parallel decrementStock on last unit",
+          "status": "passed",
+          "title": "REPO-CONTRACT-04: product_variants supports findBySku, findByProductId, and atomic parallel decrementStock on last unit",
+          "duration": 3.908951000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository contract suite [in-memory]"],
+          "fullName": "Repository contract suite [in-memory] REPO-CONTRACT-05: supports create/read/update/count across remaining domain entities",
+          "status": "passed",
+          "title": "REPO-CONTRACT-05: supports create/read/update/count across remaining domain entities",
+          "duration": 5.767426999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository factory"],
+          "fullName": "Repository factory UNIT-REPO-FACTORY-01: selects in-memory registry when storageMode is in-memory",
+          "status": "passed",
+          "title": "UNIT-REPO-FACTORY-01: selects in-memory registry when storageMode is in-memory",
+          "duration": 1.2825079999999502,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Repository factory"],
+          "fullName": "Repository factory UNIT-REPO-FACTORY-02: throws explicit error for postgresql before Stage 36",
+          "status": "passed",
+          "title": "UNIT-REPO-FACTORY-02: throws explicit error for postgresql before Stage 36",
+          "duration": 1.3488189999999918,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023113175,
+      "endTime": 1798023113202.3489,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/shared/tests/repository.contract.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02)"
+          ],
+          "fullName": "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02) UNIT-ACC-01: validates login, OTP, sign-up, profile, and address forms accurately",
+          "status": "passed",
+          "title": "UNIT-ACC-01: validates login, OTP, sign-up, profile, and address forms accurately",
+          "duration": 5.914425000000051,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02)"
+          ],
+          "fullName": "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02) UNIT-ACC-02: detects expired sessions accurately",
+          "status": "passed",
+          "title": "UNIT-ACC-02: detects expired sessions accurately",
+          "duration": 0.8535029999999324,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02)"
+          ],
+          "fullName": "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02) E2E-ACC-01: runs complete sign-up -> login -> profile edit -> address CRUD -> logout flow",
+          "status": "passed",
+          "title": "E2E-ACC-01: runs complete sign-up -> login -> profile edit -> address CRUD -> logout flow",
+          "duration": 284.48083700000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02)"
+          ],
+          "fullName": "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02) E2E-ACC-02: refreshes expired access token transparently and redirects to login when refresh fails",
+          "status": "passed",
+          "title": "E2E-ACC-02: refreshes expired access token transparently and redirects to login when refresh fails",
+          "duration": 90.40574500000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02)"
+          ],
+          "fullName": "Stage 16: Customer account client, validation, and session expiry (WF 1, CUS-01, CUS-02) E2E-ACC-03: completes OTP request and verify login flow and surfaces invalid OTP error",
+          "status": "passed",
+          "title": "E2E-ACC-03: completes OTP request and verify login flow and surfaces invalid OTP error",
+          "duration": 70.43389200000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023106437,
+      "endTime": 1798023106889.4338,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/account/tests/accountFlow.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 16: Customer account UI views (WF 1, CUS-01, CUS-02)"],
+          "fullName": "Stage 16: Customer account UI views (WF 1, CUS-01, CUS-02) UI-ACC-01: renders login, OTP, sign-up forms with inline field errors and expired-session redirect banner",
+          "status": "passed",
+          "title": "UI-ACC-01: renders login, OTP, sign-up forms with inline field errors and expired-session redirect banner",
+          "duration": 29.182924999999955,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 16: Customer account UI views (WF 1, CUS-01, CUS-02)"],
+          "fullName": "Stage 16: Customer account UI views (WF 1, CUS-01, CUS-02) UI-ACC-02: renders profile editor, saved addresses manager, and order history placeholder",
+          "status": "passed",
+          "title": "UI-ACC-02: renders profile editor, saved addresses manager, and order history placeholder",
+          "duration": 17.993499999999926,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023112145,
+      "endTime": 1798023112191.9934,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/account/tests/accountPages.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Auth module (Stage 5 — WF 1, DB 3, CUS-01)", "Crypto & OTP helpers"],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Crypto & OTP helpers UNIT-AUTH-01: hashes and verifies passwords securely with scrypt",
+          "status": "passed",
+          "title": "UNIT-AUTH-01: hashes and verifies passwords securely with scrypt",
+          "duration": 220.034532,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Auth module (Stage 5 — WF 1, DB 3, CUS-01)", "Crypto & OTP helpers"],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Crypto & OTP helpers UNIT-AUTH-02: generates 6-digit OTPs, hashes/verifies them, and records messages in FakeOtpProvider",
+          "status": "passed",
+          "title": "UNIT-AUTH-02: generates 6-digit OTPs, hashes/verifies them, and records messages in FakeOtpProvider",
+          "duration": 3.6939539999999624,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Auth module (Stage 5 — WF 1, DB 3, CUS-01)", "Crypto & OTP helpers"],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Crypto & OTP helpers UNIT-AUTH-03: signs, verifies, rejects tampered/wrong-type/expired tokens",
+          "status": "passed",
+          "title": "UNIT-AUTH-03: signs, verifies, rejects tampered/wrong-type/expired tokens",
+          "duration": 5.738266999999951,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Auth module (Stage 5 — WF 1, DB 3, CUS-01)", "Crypto & OTP helpers"],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Crypto & OTP helpers UNIT-AUTH-04: loadAuthConfig reads env override or creates ephemeral secret",
+          "status": "passed",
+          "title": "UNIT-AUTH-04: loadAuthConfig reads env override or creates ephemeral secret",
+          "duration": 0.8721570000000156,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Registration & role escalation protection"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Registration & role escalation protection API-AUTH-01: registers customer, seller (pending), and tailor (pending) without leaking password_hash",
+          "status": "passed",
+          "title": "API-AUTH-01: registers customer, seller (pending), and tailor (pending) without leaking password_hash",
+          "duration": 299.976175,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Registration & role escalation protection"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Registration & role escalation protection API-AUTH-02: blocks role escalation attempts (admin / guest) on public register",
+          "status": "passed",
+          "title": "API-AUTH-02: blocks role escalation attempts (admin / guest) on public register",
+          "duration": 10.274032999999918,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "OTP login & wrong-attempt lockout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) OTP login & wrong-attempt lockout API-AUTH-03: requests OTP without revealing code or account existence, verifies, and blocks replay",
+          "status": "passed",
+          "title": "API-AUTH-03: requests OTP without revealing code or account existence, verifies, and blocks replay",
+          "duration": 79.09154400000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "OTP login & wrong-attempt lockout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) OTP login & wrong-attempt lockout API-AUTH-04: blocks user after repeated wrong OTPs and rejects expired OTP",
+          "status": "passed",
+          "title": "API-AUTH-04: blocks user after repeated wrong OTPs and rejects expired OTP",
+          "duration": 78.0101830000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Password login, lockout, tokens & logout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Password login, lockout, tokens & logout API-AUTH-05: supports password login and locks out after repeated failures",
+          "status": "passed",
+          "title": "API-AUTH-05: supports password login and locks out after repeated failures",
+          "duration": 338.9468430000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Password login, lockout, tokens & logout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Password login, lockout, tokens & logout API-AUTH-06: protects /me against missing, malformed, and expired tokens",
+          "status": "passed",
+          "title": "API-AUTH-06: protects /me against missing, malformed, and expired tokens",
+          "duration": 72.768462,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Password login, lockout, tokens & logout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Password login, lockout, tokens & logout API-AUTH-07: refreshes active tokens and rejects access token used as refresh token",
+          "status": "passed",
+          "title": "API-AUTH-07: refreshes active tokens and rejects access token used as refresh token",
+          "duration": 66.68433600000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Password login, lockout, tokens & logout"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Password login, lockout, tokens & logout API-AUTH-08: logout revokes session so access and refresh tokens stop working",
+          "status": "passed",
+          "title": "API-AUTH-08: logout revokes session so access and refresh tokens stop working",
+          "duration": 63.56766799999991,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Auth module (Stage 5 — WF 1, DB 3, CUS-01)",
+            "Role guards & blocked accounts"
+          ],
+          "fullName": "Auth module (Stage 5 — WF 1, DB 3, CUS-01) Role guards & blocked accounts API-AUTH-09: customer token cannot reach seller, tailor, or admin routes; blocked user rejected",
+          "status": "passed",
+          "title": "API-AUTH-09: customer token cannot reach seller, tailor, or admin routes; blocked user rejected",
+          "duration": 242.34536900000012,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023092319,
+      "endTime": 1798023093803.3455,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/auth/tests/auth.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) UNIT-CAT-01: validates category create/update payloads and attribute value lists",
+          "status": "passed",
+          "title": "UNIT-CAT-01: validates category create/update payloads and attribute value lists",
+          "duration": 6.953387000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) API-CAT-01: admin creates nested category tree, lists tree/flat/detail, updates, moves to root, and logs audits",
+          "status": "passed",
+          "title": "API-CAT-01: admin creates nested category tree, lists tree/flat/detail, updates, moves to root, and logs audits",
+          "duration": 396.25014,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) API-CAT-02: rejects self-parent, 2-node, and 3-node circular parent relationships",
+          "status": "passed",
+          "title": "API-CAT-02: rejects self-parent, 2-node, and 3-node circular parent relationships",
+          "duration": 254.4114840000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) API-CAT-03: blocks deleting categories with children or products, allows deleting empty leaf",
+          "status": "passed",
+          "title": "API-CAT-03: blocks deleting categories with children or products, allows deleting empty leaf",
+          "duration": 234.957762,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) API-CAT-04: serves default sizes and colours, allows admin replacement, and falls back on bad JSON",
+          "status": "passed",
+          "title": "API-CAT-04: serves default sizes and colours, allows admin replacement, and falls back on bad JSON",
+          "duration": 259.69861600000013,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Categories and attributes (Stage 9 — ADM-02, DB 6)"],
+          "fullName": "Categories and attributes (Stage 9 — ADM-02, DB 6) API-CAT-05: enforces admin RBAC and handles invalid/missing category IDs",
+          "status": "passed",
+          "title": "API-CAT-05: enforces admin RBAC and handles invalid/missing category IDs",
+          "duration": 249.6663719999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023096404,
+      "endTime": 1798023097806.6663,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/catalogue/tests/catalogue.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) UNIT-IMG-01: validates magic bytes, storage config, owned URLs (local and R2), and upload schemas",
+          "status": "passed",
+          "title": "UNIT-IMG-01: validates magic bytes, storage config, owned URLs (local and R2), and upload schemas",
+          "duration": 7.731152999999949,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) API-IMG-01: uploads valid JPEG, PNG, and WebP images, shows them on product, and serves them safely",
+          "status": "passed",
+          "title": "API-IMG-01: uploads valid JPEG, PNG, and WebP images, shows them on product, and serves them safely",
+          "duration": 411.502304,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) API-IMG-02: rejects invalid MIME type, spoofed bytes, mismatched MIME, empty file, and oversize image",
+          "status": "passed",
+          "title": "API-IMG-02: rejects invalid MIME type, spoofed bytes, mismatched MIME, empty file, and oversize image",
+          "duration": 267.01074199999994,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) API-IMG-03: allows up to 8 images per product and rejects the 9th",
+          "status": "passed",
+          "title": "API-IMG-03: allows up to 8 images per product and rejects the 9th",
+          "duration": 272.28599899999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) API-IMG-04: rejects foreign URLs and accepts owned platform storage URLs with insertion position",
+          "status": "passed",
+          "title": "API-IMG-04: rejects foreign URLs and accepts owned platform storage URLs with insertion position",
+          "duration": 266.609962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Image handling and storage (Stage 11 — TECH 1, 3; DB 6)"],
+          "fullName": "Image handling and storage (Stage 11 — TECH 1, 3; DB 6) API-IMG-05: supports reorder, delete with file cleanup, ownership isolation, RBAC, and safe media routing",
+          "status": "passed",
+          "title": "API-IMG-05: supports reorder, delete with file cleanup, ownership isolation, RBAC, and safe media routing",
+          "duration": 370.80378699999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023090186,
+      "endTime": 1798023091781.8037,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/catalogue/tests/image.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6)"
+          ],
+          "fullName": "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6) UNIT-PROD-01: validates paise prices, MRP, stock, GST default, SKU, status, and extra fields",
+          "status": "passed",
+          "title": "UNIT-PROD-01: validates paise prices, MRP, stock, GST default, SKU, status, and extra fields",
+          "duration": 11.653636000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6)"
+          ],
+          "fullName": "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6) API-PROD-01: approved seller creates, reads, updates products with paise pricing, stitching flag, and public filters",
+          "status": "passed",
+          "title": "API-PROD-01: approved seller creates, reads, updates products with paise pricing, stitching flag, and public filters",
+          "duration": 394.74307699999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6)"
+          ],
+          "fullName": "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6) API-PROD-02: hidden products disappear from public listing and unapproved sellers cannot list",
+          "status": "passed",
+          "title": "API-PROD-02: hidden products disappear from public listing and unapproved sellers cannot list",
+          "duration": 346.80409900000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6)"
+          ],
+          "fullName": "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6) API-PROD-03: enforces strict ownership isolation and role guards",
+          "status": "passed",
+          "title": "API-PROD-03: enforces strict ownership isolation and role guards",
+          "duration": 419.030031,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6)"
+          ],
+          "fullName": "Seller product catalogue and variants (Stage 10 — SEL-02, WF 4.2, DB 6) API-PROD-04: rejects negative stock, duplicate variants, duplicate SKUs, and bad IDs",
+          "status": "passed",
+          "title": "API-PROD-04: rejects negative stock, duplicate variants, duplicate SKUs, and bad IDs",
+          "duration": 295.09284,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023094350,
+      "endTime": 1798023095818.0928,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/catalogue/tests/product.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) UNIT-SRCH-01: validates query defaults, bounds, price range, sort, booleans, and rejects unknown keys",
+          "status": "passed",
+          "title": "UNIT-SRCH-01: validates query defaults, bounds, price range, sort, booleans, and rejects unknown keys",
+          "duration": 8.406802999999968,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) API-SRCH-01: returns only approved sellers active in-stock products and matches size+colour on the same variant",
+          "status": "passed",
+          "title": "API-SRCH-01: returns only approved sellers active in-stock products and matches size+colour on the same variant",
+          "duration": 411.11794,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) API-SRCH-02: filters by keyword, category tree, price range, size, colour, seller, shop, stitching flag, and combinations",
+          "status": "passed",
+          "title": "API-SRCH-02: filters by keyword, category tree, price range, size, colour, seller, shop, stitching flag, and combinations",
+          "duration": 321.883277,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) API-SRCH-03: handles special regex/SQL/HTML characters in keywords safely and returns clean empty pages",
+          "status": "passed",
+          "title": "API-SRCH-03: handles special regex/SQL/HTML characters in keywords safely and returns clean empty pages",
+          "duration": 217.50854300000015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) API-SRCH-04: sorts properly and paginates 20 per page including last page and beyond-last page",
+          "status": "passed",
+          "title": "API-SRCH-04: sorts properly and paginates 20 per page including last page and beyond-last page",
+          "duration": 304.41393199999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11)"
+          ],
+          "fullName": "Product search, filter, sort, and pagination (Stage 12 — CUS-03, CUS-04, DB 11) API-SRCH-05: rejects invalid filter parameters with 400",
+          "status": "passed",
+          "title": "API-SRCH-05: rejects invalid filter parameters with 400",
+          "duration": 134.8299410000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023098403,
+      "endTime": 1798023099801.8298,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/catalogue/tests/search.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Customer profile & addresses module (Stage 6 — CUS-02, DB 4)"],
+          "fullName": "Customer profile & addresses module (Stage 6 — CUS-02, DB 4) API-CUS-01: reads and updates customer profile with valid fields and rejects invalid birth_date/language",
+          "status": "passed",
+          "title": "API-CUS-01: reads and updates customer profile with valid fields and rejects invalid birth_date/language",
+          "duration": 177.62280399999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Customer profile & addresses module (Stage 6 — CUS-02, DB 4)"],
+          "fullName": "Customer profile & addresses module (Stage 6 — CUS-02, DB 4) API-CUS-02: enforces Indian 6-digit pincode validation on add and edit",
+          "status": "passed",
+          "title": "API-CUS-02: enforces Indian 6-digit pincode validation on add and edit",
+          "duration": 121.28611000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Customer profile & addresses module (Stage 6 — CUS-02, DB 4)"],
+          "fullName": "Customer profile & addresses module (Stage 6 — CUS-02, DB 4) API-CUS-03: enforces exactly one default address across add, edit, set-default, and delete",
+          "status": "passed",
+          "title": "API-CUS-03: enforces exactly one default address across add, edit, set-default, and delete",
+          "duration": 86.47980300000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Customer profile & addresses module (Stage 6 — CUS-02, DB 4)"],
+          "fullName": "Customer profile & addresses module (Stage 6 — CUS-02, DB 4) API-CUS-04: isolates ownership — user A cannot read, edit, set default, or delete user B addresses",
+          "status": "passed",
+          "title": "API-CUS-04: isolates ownership — user A cannot read, edit, set default, or delete user B addresses",
+          "duration": 144.21661599999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Customer profile & addresses module (Stage 6 — CUS-02, DB 4)"],
+          "fullName": "Customer profile & addresses module (Stage 6 — CUS-02, DB 4) API-CUS-05: blocks unauthenticated users and non-customer roles from customer routes",
+          "status": "passed",
+          "title": "API-CUS-05: blocks unauthenticated users and non-customer roles from customer routes",
+          "duration": 77.51095199999986,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023105269,
+      "endTime": 1798023105876.511,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/customer/tests/customer.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) UNIT-HEALTH-01: InMemoryHealthRepository reports in-memory mode and UTC ISO timestamp",
+          "status": "passed",
+          "title": "UNIT-HEALTH-01: InMemoryHealthRepository reports in-memory mode and UTC ISO timestamp",
+          "duration": 3.371189999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) UNIT-HEALTH-02: HealthService returns ok status using repository interface",
+          "status": "passed",
+          "title": "UNIT-HEALTH-02: HealthService returns ok status using repository interface",
+          "duration": 1.6551259999999957,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) API-HEALTH-01: GET /health returns 200 ok with unified JSON envelope",
+          "status": "passed",
+          "title": "API-HEALTH-01: GET /health returns 200 ok with unified JSON envelope",
+          "duration": 56.048823000000084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) API-HEALTH-02: GET /api/v1/health returns 200 ok",
+          "status": "passed",
+          "title": "API-HEALTH-02: GET /api/v1/health returns 200 ok",
+          "duration": 8.471317999999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) API-COMMON-01: Unknown route returns consistent 404 JSON error",
+          "status": "passed",
+          "title": "API-COMMON-01: Unknown route returns consistent 404 JSON error",
+          "duration": 8.643607000000088,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) API-COMMON-02: App with mountNotFound=false still guards /api/* with 404 JSON",
+          "status": "passed",
+          "title": "API-COMMON-02: App with mountNotFound=false still guards /api/* with 404 JSON",
+          "duration": 5.09524799999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Health module (Stage 2 pipeline)"],
+          "fullName": "Health module (Stage 2 pipeline) API-COMMON-03: errorHandler handles AppError and unexpected errors safely",
+          "status": "passed",
+          "title": "API-COMMON-03: errorHandler handles AppError and unexpected errors safely",
+          "duration": 7.681742999999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023110826,
+      "endTime": 1798023110916.6816,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/health/tests/health.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5)"],
+          "fullName": "Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5) API-SEL-01: onboards seller & shop (GSTIN optional, bank masked) and validates GSTIN/PAN/UPI/URL",
+          "status": "passed",
+          "title": "API-SEL-01: onboards seller & shop (GSTIN optional, bank masked) and validates GSTIN/PAN/UPI/URL",
+          "duration": 375.27302099999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5)"],
+          "fullName": "Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5) API-SEL-02: admin approves seller -> active shop, audit log, notification event, and status history",
+          "status": "passed",
+          "title": "API-SEL-02: admin approves seller -> active shop, audit log, notification event, and status history",
+          "duration": 197.9090520000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5)"],
+          "fullName": "Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5) API-SEL-03: admin rejects with reason (required), seller notified and can resubmit to pending",
+          "status": "passed",
+          "title": "API-SEL-03: admin rejects with reason (required), seller notified and can resubmit to pending",
+          "duration": 192.4292210000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5)"],
+          "fullName": "Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5) API-SEL-04: unapproved and suspended sellers cannot list products; suspended seller products disappear from public views",
+          "status": "passed",
+          "title": "API-SEL-04: unapproved and suspended sellers cannot list products; suspended seller products disappear from public views",
+          "duration": 199.848297,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5)"],
+          "fullName": "Seller onboarding and approval (Stage 7 — SEL-01, WF 1/4, DB 5) API-SEL-05: supports seller overview, adding second shop, RBAC checks, and invalid ID/filter errors",
+          "status": "passed",
+          "title": "API-SEL-05: supports seller overview, adding second shop, RBAC checks, and invalid ID/filter errors",
+          "duration": 260.11884999999984,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023100351,
+      "endTime": 1798023101577.119,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/sellers/tests/seller.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail API + E2E flow (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail API + E2E flow (CUS-03, CUS-04, CUS-05) API-PROD-05: returns enriched product detail with gallery, variants, shop, seller, reviews, rating, and delivery estimate without leaking private fields",
+          "status": "passed",
+          "title": "API-PROD-05: returns enriched product detail with gallery, variants, shop, seller, reviews, rating, and delivery estimate without leaking private fields",
+          "duration": 85.02749399999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail API + E2E flow (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail API + E2E flow (CUS-03, CUS-04, CUS-05) E2E-CUS-01: completes search -> filter -> sort -> open detail -> select size and verify exact stock & stitching data",
+          "status": "passed",
+          "title": "E2E-CUS-01: completes search -> filter -> sort -> open detail -> select size and verify exact stock & stitching data",
+          "duration": 22.189943000000085,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023107438,
+      "endTime": 1798023107545.19,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/storefront/tests/cataloguePages.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05) UI-PLP-01: renders filters, sort dropdown, product grid, and pagination controls",
+          "status": "passed",
+          "title": "UI-PLP-01: renders filters, sort dropdown, product grid, and pagination controls",
+          "duration": 50.30171400000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05) UI-PLP-02: renders clean empty state when no products match filters",
+          "status": "passed",
+          "title": "UI-PLP-02: renders clean empty state when no products match filters",
+          "duration": 6.094466000000011,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05) UI-PDP-01: renders gallery, size picker, stock status, seller, rating, reviews, delivery estimate, and stitching button",
+          "status": "passed",
+          "title": "UI-PDP-01: renders gallery, size picker, stock status, seller, rating, reviews, delivery estimate, and stitching button",
+          "duration": 9.922372999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05)"
+          ],
+          "fullName": "Stage 15: Product listing & detail UI views (CUS-03, CUS-04, CUS-05) UI-PDP-02: hides custom stitching button when disabled and shows out-of-stock state cleanly",
+          "status": "passed",
+          "title": "UI-PDP-02: hides custom stitching button when disabled and shows out-of-stock state cleanly",
+          "duration": 5.986950999999976,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023109565,
+      "endTime": 1798023109636.987,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/storefront/tests/cataloguePages.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 14: Home storefront API"],
+          "fullName": "Stage 14: Home storefront API API-HOME-01: returns empty storefront arrays when repositories have no data",
+          "status": "passed",
+          "title": "API-HOME-01: returns empty storefront arrays when repositories have no data",
+          "duration": 63.076864,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home storefront API"],
+          "fullName": "Stage 14: Home storefront API API-HOME-02: enforces public visibility rules for products, shops, sellers, and banners",
+          "status": "passed",
+          "title": "API-HOME-02: enforces public visibility rules for products, shops, sellers, and banners",
+          "duration": 11.329221999999959,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home storefront API"],
+          "fullName": "Stage 14: Home storefront API API-HOME-03: aggregates subtree counts, cover images, ratings, stock, and ordering",
+          "status": "passed",
+          "title": "API-HOME-03: aggregates subtree counts, cover images, ratings, stock, and ordering",
+          "duration": 19.589762999999948,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home storefront API"],
+          "fullName": "Stage 14: Home storefront API UNIT-HOME-01: seedStorefrontIfEmpty populates sample storefront once and is idempotent",
+          "status": "passed",
+          "title": "UNIT-HOME-01: seedStorefrontIfEmpty populates sample storefront once and is idempotent",
+          "duration": 9.824294000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023110188,
+      "endTime": 1798023110292.8242,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/storefront/tests/home.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 14: Home page navigation & responsive layout"],
+          "fullName": "Stage 14: Home page navigation & responsive layout UI-HOME-01: renders hero banner, search bar, category tiles, offer banners, featured, new arrivals, and mobile menu",
+          "status": "passed",
+          "title": "UI-HOME-01: renders hero banner, search bar, category tiles, offer banners, featured, new arrivals, and mobile menu",
+          "duration": 57.53755699999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home page navigation & responsive layout"],
+          "fullName": "Stage 14: Home page navigation & responsive layout UI-HOME-02: resolves every in-page anchor link to a real rendered section ID",
+          "status": "passed",
+          "title": "UI-HOME-02: resolves every in-page anchor link to a real rendered section ID",
+          "duration": 12.727981,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home page navigation & responsive layout"],
+          "fullName": "Stage 14: Home page navigation & responsive layout UI-HOME-03: blocks unsafe banner link protocols while allowing safe links",
+          "status": "passed",
+          "title": "UI-HOME-03: blocks unsafe banner link protocols while allowing safe links",
+          "duration": 1.7848940000000084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home page navigation & responsive layout"],
+          "fullName": "Stage 14: Home page navigation & responsive layout UI-HOME-04: renders active category highlight and empty search state with clear filters control",
+          "status": "passed",
+          "title": "UI-HOME-04: renders active category highlight and empty search state with clear filters control",
+          "duration": 9.399070999999935,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 14: Home page navigation & responsive layout"],
+          "fullName": "Stage 14: Home page navigation & responsive layout UI-HOME-05: matches responsive layout structure at phone (390px), tablet (768px), and desktop (1280px)",
+          "status": "passed",
+          "title": "UI-HOME-05: matches responsive layout structure at phone (390px), tablet (768px), and desktop (1280px)",
+          "duration": 42.23965499999997,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023108138,
+      "endTime": 1798023108261.2397,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/storefront/tests/homePage.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5)"],
+          "fullName": "Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5) UNIT-TAI-01: validateServiceList rejects empty list, duplicate garment types, bad prices, and extra fields",
+          "status": "passed",
+          "title": "UNIT-TAI-01: validateServiceList rejects empty list, duplicate garment types, bad prices, and extra fields",
+          "duration": 5.126029000000017,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5)"],
+          "fullName": "Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5) API-TAI-01: creates/updates tailor profile with skills, price list, turnaround, and service area",
+          "status": "passed",
+          "title": "API-TAI-01: creates/updates tailor profile with skills, price list, turnaround, and service area",
+          "duration": 329.534272,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5)"],
+          "fullName": "Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5) API-TAI-02: only approved tailors appear publicly and can be chosen for stitching",
+          "status": "passed",
+          "title": "API-TAI-02: only approved tailors appear publicly and can be chosen for stitching",
+          "duration": 205.29317100000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5)"],
+          "fullName": "Tailor profiles and approval (Stage 8 — TAI-01, ADM-01, DB 5) API-TAI-03: handles rejection with reason, resubmission to pending, admin filters, and RBAC",
+          "status": "passed",
+          "title": "API-TAI-03: handles rejection with reason, resubmission to pending, admin filters, and RBAC",
+          "duration": 200.358291,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023103953,
+      "endTime": 1798023104694.3584,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/tailors/tests/tailor.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4)"
+          ],
+          "fullName": "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4) UNIT-WISH-01: enforces atomic composite uniqueness on (user_id, product_id) and supports lookup/delete",
+          "status": "passed",
+          "title": "UNIT-WISH-01: enforces atomic composite uniqueness on (user_id, product_id) and supports lookup/delete",
+          "duration": 8.958296000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4)"
+          ],
+          "fullName": "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4) API-WISH-01: enforces customer authentication, role guards, input validation, and public product visibility",
+          "status": "passed",
+          "title": "API-WISH-01: enforces customer authentication, role guards, input validation, and public product visibility",
+          "duration": 378.537376,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4)"
+          ],
+          "fullName": "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4) API-WISH-02: supports add, list, remove, blocks duplicates (sequential & concurrent), isolates users, and omits private fields",
+          "status": "passed",
+          "title": "API-WISH-02: supports add, list, remove, blocks duplicates (sequential & concurrent), isolates users, and omits private fields",
+          "duration": 271.44729199999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4)"
+          ],
+          "fullName": "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4) API-WISH-03: marks hidden, suspended-seller, and removed products as unavailable and allows removing them",
+          "status": "passed",
+          "title": "API-WISH-03: marks hidden, suspended-seller, and removed products as unavailable and allows removing them",
+          "duration": 252.41095700000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [
+            "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4)"
+          ],
+          "fullName": "Stage 17: Wishlist repository, API, and end-to-end flows (CUS-06, DB 4) E2E-WISH-01: runs complete AccountApiClient wishlist workflow (add, duplicate error, unavailable, remove)",
+          "status": "passed",
+          "title": "E2E-WISH-01: runs complete AccountApiClient wishlist workflow (add, duplicate error, unavailable, remove)",
+          "duration": 301.76664800000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023102154,
+      "endTime": 1798023103366.7666,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/wishlist/tests/wishlist.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 17: Wishlist page UI views (CUS-06)"],
+          "fullName": "Stage 17: Wishlist page UI views (CUS-06) UI-WISH-01: renders available, out-of-stock, hidden, seller-unavailable, and removed items clearly and blocks unsafe URLs",
+          "status": "passed",
+          "title": "UI-WISH-01: renders available, out-of-stock, hidden, seller-unavailable, and removed items clearly and blocks unsafe URLs",
+          "duration": 79.98162200000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 17: Wishlist page UI views (CUS-06)"],
+          "fullName": "Stage 17: Wishlist page UI views (CUS-06) UI-WISH-02: renders signed-out prompt, loading state, error alert, and empty wishlist state",
+          "status": "passed",
+          "title": "UI-WISH-02: renders signed-out prompt, loading state, error alert, and empty wishlist state",
+          "duration": 7.301705000000084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023112728,
+      "endTime": 1798023112815.3018,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/modules/wishlist/tests/wishlistPage.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UNIT-DS-01: keeps design tokens aligned with the HTML prototype and formats paise accurately",
+          "status": "passed",
+          "title": "UNIT-DS-01: keeps design tokens aligned with the HTML prototype and formats paise accurately",
+          "duration": 28.216770999999994,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-01: renders Header desktop bar and mobile drawer snapshots",
+          "status": "passed",
+          "title": "UI-DS-01: renders Header desktop bar and mobile drawer snapshots",
+          "duration": 26.044501000000082,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-02: renders Footer snapshot with links and copyright",
+          "status": "passed",
+          "title": "UI-DS-02: renders Footer snapshot with links and copyright",
+          "duration": 1.7345360000000483,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-03: renders ProductCard snapshots with photo and missing-photo fallback",
+          "status": "passed",
+          "title": "UI-DS-03: renders ProductCard snapshots with photo and missing-photo fallback",
+          "duration": 5.26191300000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-04: renders Button variants and FormFields snapshots",
+          "status": "passed",
+          "title": "UI-DS-04: renders Button variants and FormFields snapshots",
+          "duration": 2.770148000000063,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-05: renders Modal open and closed snapshots",
+          "status": "passed",
+          "title": "UI-DS-05: renders Modal open and closed snapshots",
+          "duration": 2.904525000000035,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Stage 13: Frontend design system"],
+          "fullName": "Stage 13: Frontend design system UI-DS-06: matches responsive layout snapshots at phone (390px), tablet (768px), and desktop (1280px)",
+          "status": "passed",
+          "title": "UI-DS-06: matches responsive layout snapshots at phone (390px), tablet (768px), and desktop (1280px)",
+          "duration": 18.058368000000087,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1798023111498,
+      "endTime": 1798023111583.0583,
+      "status": "passed",
+      "message": "",
+      "name": "/app/applet/src/shared/ui/tests/designSystem.test.tsx"
+    }
+  ]
+}

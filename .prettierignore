@@ -1,0 +1,6 @@
+dist
+coverage
+node_modules
+public/assets
+bun.lock
+package-lock.json
